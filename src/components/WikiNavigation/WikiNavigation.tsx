@@ -37,6 +37,7 @@ export default function WikiNavigation({
       title: "Игровые возможности",
       pages: [
         pageMap.get("voice"),
+        pageMap.get("custom-disc"),
         pageMap.get("crafts"),
         pageMap.get("points"),
         pageMap.get("profile"),
