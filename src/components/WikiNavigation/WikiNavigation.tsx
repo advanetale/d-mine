@@ -40,6 +40,7 @@ export default function WikiNavigation({
         pageMap.get("crafts"),
         pageMap.get("points"),
         pageMap.get("profile"),
+        pageMap.get("skin-change"),
         pageMap.get("colored-nick"),
         pageMap.get("badges"),
       ].filter(Boolean) as WikiPage[],
